@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+    http://www.springframework.org/schema/beans/spring-beans.xsd
+    http://www.springframework.org/schema/context
+    http://www.springframework.org/schema/context/spring-context.xsd">
+
+
+	<bean id="e1" class="com.itp.model.Engine" scope="prototype">
+		<constructor-arg value="1500"></constructor-arg>
+		<constructor-arg value="Toyota"></constructor-arg>
+		<constructor-arg value="Petrol"></constructor-arg>
+	</bean>
+	<bean id="e2" class="com.itp.model.Engine">
+		<property name="engineCC">
+			<value>2500</value>
+		</property>
+		<property name="engineMfgName">
+			<value>Tesla</value>
+		</property>
+		<property name="engineType">
+			<value>Electric</value>
+		</property>
+	</bean>
+	<bean id="t1" class="com.itp.model.Tyre">
+		<constructor-arg value="25"></constructor-arg>
+		<constructor-arg value="MRF"></constructor-arg>
+		<constructor-arg value="Rubber"></constructor-arg>
+	</bean>
+	
+	<bean id="t2" class="com.itp.model.Tyre">
+		<property name="tyreRadius">
+			<value>27</value>
+		</property>
+		<property name="tyreMfgName">
+			<value>Ceat</value>
+		</property>
+		<property name="tyreMaterial">
+			<value>Carbon Fiber</value>
+		</property>
+	</bean>
+	
+	<!-- <bean id="c1" class="com.itp.model.Car">
+		<constructor-arg value="Q3"></constructor-arg>
+		<constructor-arg value="Audi"></constructor-arg>
+		<constructor-arg value="White"></constructor-arg>
+		<constructor-arg value="100.0"></constructor-arg>
+		<constructor-arg ref="t1"></constructor-arg>
+		<constructor-arg ref="e1"></constructor-arg>
+	</bean> -->
+	
+	<bean id="c2" class="com.itp.model.Car">
+		<property name="carModelName">
+			<value>Thar</value>
+		</property>
+		<property name="carMfgName">
+			<value>Mahindra</value>
+		</property>
+		<property name="carColor">
+			<value>Black</value>
+		</property>
+		<property name="carPrice">
+			<value>700.0</value>
+		</property>
+		<property name="t1" ref="t2"> </property>
+		<property name="e1" ref="e2"> </property>
+	</bean>
+
+</beans>
