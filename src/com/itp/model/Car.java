@@ -20,6 +20,13 @@ public class Car {
 		this.e1 = e1;
 	}
 	
+	public Car(String carModelName, String carMfgName, String carColor, double carPrice) {
+		this.carModelName = carModelName;
+		this.carMfgName = carMfgName;
+		this.carColor = carColor;
+		this.carPrice = carPrice;
+	}
+	
 	public Car(Car temp) {
 		this.carModelName = temp.carModelName;
 		this.carMfgName = temp.carMfgName;
@@ -70,6 +77,10 @@ public class Car {
 				+ ", carPrice=" + carPrice + ", t1=" + t1 + ", e1=" + e1 + "]";
 	}
 	
+	public void carStart()
+	{
+		e1.engineStart();
+	}
 	
 
 }

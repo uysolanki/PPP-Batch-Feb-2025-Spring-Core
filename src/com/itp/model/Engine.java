@@ -5,7 +5,7 @@ public class Engine {
 	private int engineCC;
 	private String engineMfgName;
 	private String engineType;
-	public Engine() {}
+	public Engine() {System.out.println("No Args constructor of Engine invoked");}
 	public Engine(int engineCC, String engineMfgName, String engineType)
 	{
 		this.engineCC = engineCC;
@@ -37,6 +37,9 @@ public class Engine {
 		return "Engine [engineCC=" + engineCC + ", engineMfgName=" + engineMfgName + ", engineType=" + engineType + "]";
 	}
 	
-	
+	public void engineStart()
+	{
+		System.out.println("Vrooommm!!");
+	}
 
 }
