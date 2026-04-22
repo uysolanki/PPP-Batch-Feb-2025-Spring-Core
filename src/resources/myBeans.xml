@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<!-- <?xml version="1.0" encoding="UTF-8"?>
 <beans xmlns="http://www.springframework.org/schema/beans"
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 	xmlns:context="http://www.springframework.org/schema/context"
@@ -70,12 +70,12 @@
 		<property name="e1" ref="e2"> </property>
 	</bean>
 	
-	<!--  <bean id="c3" class="com.itp.model.Car" autowire="byType">
+	 <bean id="c3" class="com.itp.model.Car" autowire="byType">
 		<constructor-arg value="Q3"></constructor-arg>
 		<constructor-arg value="Audi"></constructor-arg>
 		<constructor-arg value="White"></constructor-arg>
 		<constructor-arg value="100.0"></constructor-arg>
-	</bean>  -->
+	</bean> 
 	
 	 <bean id="c4" class="com.itp.model.Car" autowire="byName">
 		<constructor-arg value="Q3"></constructor-arg>
@@ -84,7 +84,7 @@
 		<constructor-arg value="100.0"></constructor-arg>
 	</bean> 
 	
-	 <bean id="p1" class="com.itp.model.Player" > <!--  init-method="morning" destroy-method="night" -->
+	 <bean id="p1" class="com.itp.model.Player" >  init-method="morning" destroy-method="night"
 		<constructor-arg value="18"></constructor-arg>
 		<constructor-arg value="Virat"></constructor-arg>
 		<constructor-arg value="100"></constructor-arg>
@@ -92,3 +92,4 @@
 	</bean> 
 
 </beans>
+ -->

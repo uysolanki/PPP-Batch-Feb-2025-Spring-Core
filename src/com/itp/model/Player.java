@@ -5,7 +5,12 @@ import javax.annotation.PreDestroy;
 
 import org.springframework.beans.factory.DisposableBean;
 import org.springframework.beans.factory.InitializingBean;
+import org.springframework.stereotype.Component;
 
+@Component  //IOC container will create a bean for the component classes using default constructor 
+            //stereotype annotations @Service business logic  @Service==@Component
+            // Database   @Repository						  @Repository==@Component
+			
 public class Player// implements InitializingBean,DisposableBean
 {
 

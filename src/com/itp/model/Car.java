@@ -1,5 +1,8 @@
 package com.itp.model;
 
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Qualifier;
+
 public class Car {
 	
 	private String carModelName;
@@ -7,8 +10,13 @@ public class Car {
 	private String carColor;
 	private double carPrice;
 	
-	private Tyre t1;		//non primitve object as a data member
-	private Engine e1;		//non primitve object as a data member
+	@Autowired		//byType Field DI
+	@Qualifier("t1")//byName
+	private Tyre t1;		
+	
+	@Autowired		//byType  Field DI
+	//@Qualifier("e1")//byName
+	private Engine e1;		
 	
 	public Car() {}
 	public Car(String carModelName, String carMfgName, String carColor, double carPrice, Tyre t1, Engine e1) {
